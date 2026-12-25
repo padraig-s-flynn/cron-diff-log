@@ -1,0 +1,5 @@
+# local ignores - padraig-s-flynn
+.pytest_cache/
+.vscode/
+.DS_Store
+*.local
