@@ -1,0 +1,1 @@
+Compares live crontab entries against a baseline path set in TOML, outputs a unified diff, and disables ANSI color when NO_COLOR is set.
