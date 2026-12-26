@@ -1,0 +1,5 @@
+# cron-diff-log (padraig-s-flynn): Minimal dependencies, kept intentionally small.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
